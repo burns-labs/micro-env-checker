@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "micro-env-checker"
+version = "0.8.1"
+description = "Lightweight Python CLI utility (7a2217) for env checker with clean stdout formatting."
+authors = [{ name = "burns-labs" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "BSD-3-Clause" }
+dependencies = []
+
+[project.scripts]
+env-checker = "env_checker.cli:main"

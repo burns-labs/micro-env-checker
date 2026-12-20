@@ -1,0 +1,11 @@
+# burns-labs local ignores (7a2217)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.mypy_cache/
